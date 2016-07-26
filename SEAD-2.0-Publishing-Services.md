@@ -15,12 +15,6 @@ SEAD create data services designed to meet the needs of sustainability science r
 
 SEAD enables to curate, shares and preserves/publish data via any number of repositories.
 
-SEAD provides a way to:
-* gather data, organize and curate data
-* create an entity called a Research Object(RO), which will be preserved long term in a data repository
-* match those the data to repositories
-* In future we are hoping to track lineage, or provenance of the RO's
-
 ## Research Object Anatomy
 
 <img src="https://github.com/Data-to-Insight-Center/sead2/blob/master/docs/ro_anatomy.png" width="80%" height="80%" />
@@ -29,14 +23,9 @@ SEAD provides a way to:
 
 <img src="https://github.com/Data-to-Insight-Center/sead2/blob/master/docs/sead_components.png" width="80%" height="80%" />
 
-Project spaces enable users to:
-* Readily Drop Active Data into a Project Space
-* Harvest metadata
-* Collaborative curation
-* Organize data into Research Object
-* Link Datasets Together - link research objects, creators, collections etc.
-* Get recommendations from Matchmaker
-* Send Research Objects for publishing
+SEAD API Documentation should be accessible through the following URL.
+
+https://seadva.d2i.indiana.edu/sead-c3pr/index.html
 
 ## Curbee
 * Simple Java based publishing pipeline, keeps track of published objects, extracts minimal metadata, forms a metadata object for DataONE harvesting and support multiple repositories
@@ -50,15 +39,6 @@ Project spaces enable users to:
 * Repository profile : inspired by the Registry of Research Data Repositories(re3data.org)
 * People profiles:  Orcid ID, Google ID, Clowder identity (NCSA)
 * Data profiles are in JSON-LD format : defined by SEAD
-* Matchmaker 2.1: weighted features and fuzzy logic for more nuanced choice
-* Example of matchmaker rules are: Size, Accepted files and etc
-* Currently static routing, by mapping a set of attributes in profiles
-* There is always a direct subset of repository matches
-* We can add machine learning to this in future
-* Train the matchmaker using a set of training data
-* Apply the knowledge learned from the training set to the actual matchmaking process
-* Add fuzzy logic to improve the accuracy of the match, Ex: size
-* Currently the subset of attributes are very straightforward and simple and minimal, but would be able to expand this subset if future with the growth of repositories and metadata
 
 ## Repositories
 Preserve data for long-term reliability
@@ -75,15 +55,3 @@ Preserve data for long-term reliability
 ## IU SEAD Cloud – Landing Page
 
 <img src="https://github.com/Data-to-Insight-Center/sead2/blob/master/docs/landing_page.png" width="80%" height="80%" />
-
-## Ongoing/Future work
-
-* Long term commitment to research objects published in IU SEAD Cloud
-* Make publishing tools standalone
-* Embed SEAD publishing into existing analysis frameworks 
-* Extend Curbee to handle external submissions
-
-For more details, SEAD API Documentation should be accessible through the following URL.
-
-https://seadva.d2i.indiana.edu/sead-c3pr/index.html
-
