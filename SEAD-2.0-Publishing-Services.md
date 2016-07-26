@@ -39,10 +39,46 @@ Project spaces enable users to:
 * Send Research Objects for publishing
 
 ## Curbee
-simple Java based publishing pipeline, keeps track of published objects, extracts minimal metadata, forms a metadata object for DataONE harvesting
-Support multiple repositories
+* Simple Java based publishing pipeline, keeps track of published objects, extracts minimal metadata, forms a metadata object for DataONE harvesting and support multiple repositories
+* Accepts Research Objects that are formed as a single ORE package
+* Applies a set of micro-services to RO to ready it for a repository. Such as: Validate the object (validating the URLs) and Persist in PDT
+* Notifies recommended repository of prepared submission
+* Retains information about all objects it handles for enhanced visibility of the objects through 3rd party tools(ex: DataONE)
 
-Repositories:
-Preserve data long-term reliably
+## Matchmaker
+* Utilizes profiles about People, Data, and Repositories to recommend the most appropriate repository for a research object.
+* Repository profile : inspired by the Registry of Research Data Repositories(re3data.org)
+* People profiles:  Orcid ID, Google ID, Clowder identity (NCSA)
+* Data profiles are in JSON-LD format : defined by SEAD
+* Matchmaker 2.1: weighted features and fuzzy logic for more nuanced choice
+* Example of matchmaker rules are: Size, Accepted files and etc
+* Currently static routing, by mapping a set of attributes in profiles
+* There is always a direct subset of repository matches
+* We can add machine learning to this in future
+* Train the matchmaker using a set of training data
+* Apply the knowledge learned from the training set to the actual matchmaking process
+* Add fuzzy logic to improve the accuracy of the match, Ex: size
+* Currently the subset of attributes are very straightforward and simple and minimal, but would be able to expand this subset if future with the growth of repositories and metadata
 
+## Repositories
+Preserve data for long-term reliability
 
+## IU SEAD Cloud
+
+* Large scale replicated storage server at Indiana University
+* Highly available and ingests large scale objects easily
+* Pulls new Research Objects from SEAD
+* Uses BagIt to describe the research objects
+* Harvests minimal metadata and creates landing page per object
+* Assigns DOIs(Data Object Identifier)*
+
+## IU SEAD Cloud – Landing Page
+
+<img src="https://github.com/Data-to-Insight-Center/sead2/blob/master/docs/landing_page.png" width="80%" height="80%" />
+
+## Ongoing/Future work
+
+* Long term commitment to research objects published in IU SEAD Cloud
+* Make publishing tools standalone
+* Embed SEAD publishing into existing analysis frameworks 
+* Extend Curbee to handle external submissions
