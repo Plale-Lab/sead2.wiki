@@ -82,3 +82,8 @@ Preserve data for long-term reliability
 * Make publishing tools standalone
 * Embed SEAD publishing into existing analysis frameworks 
 * Extend Curbee to handle external submissions
+
+For more details, SEAD API Documentation should be accessible through the following URL.
+
+https://seadva.d2i.indiana.edu/sead-c3pr/index.html
+
