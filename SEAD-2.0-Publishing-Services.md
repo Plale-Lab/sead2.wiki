@@ -1,6 +1,6 @@
 # SEAD 2.0 Publishing Services
 
-Source repository for SEAD 2.0 publishing services. SEAD 2.0 is funded in large part by a grant from the National Science Foundation.  
+SEAD 2.0 is funded in large part by a grant from the National Science Foundation.  
 
 The primary components of the SEAD 2.0 suite are:  
 * Curbee: a lightweight publishing workflow; 
